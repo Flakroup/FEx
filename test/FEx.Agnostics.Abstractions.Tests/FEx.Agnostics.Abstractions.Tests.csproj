@@ -6,6 +6,10 @@
 	</PropertyGroup>
 
 	<ItemGroup>
+		<PackageReference Include="System.Text.Json" Version="$(DotNetNugetsVersion)" /> <!-- security pin: NU1903 GHSA-jhxf-6qff-p2jg / GHSA-mr7c-36pq-2g89, transitive via Microsoft.Testing.Extensions.CodeCoverage on net481 -->
+	</ItemGroup>
+
+	<ItemGroup>
 		<ProjectReference Include="..\..\src\Agnostics.Abstractions\FEx.Agnostics.Abstractions.csproj" />
 	</ItemGroup>
 

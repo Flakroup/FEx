@@ -7,6 +7,7 @@
 
 	<ItemGroup>
 		<PackageReference Include="MudBlazor" Version="9.10.0" />
+		<PackageReference Include="Microsoft.Extensions.Validation" Version="$(DotNetNugetsVersion)" /> <!-- security pin: NU1903 GHSA-rqwp-67g9-2w53, transitive via MudBlazor -->
 	</ItemGroup>
 
 </Project>
